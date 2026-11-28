@@ -130,12 +130,11 @@ def accc_download():
     '''Download Adobe Creative Cloud package'''
     version = get_version()
     print(f"\nDownloading ACCC version: {version}")
-    v = version.split(".")
-    mainVer = ".".join([v[0], v[1], v[2]])
+    v = version.split(".", 3)
+    mainVer = ".".join(v[:3])
     buildVer = str(v[3])
-
     platform = args.platform or "win64"
-    fileName = f"ACCCx{'_'.join(v)}.zip"
+    fileName = f"ACCCx{version.replace(".","_")}.zip"
     url = ACC_URL.format(
         mainVer=mainVer, buildVer=buildVer, platform=platform, fileName=fileName
     )

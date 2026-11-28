@@ -52,4 +52,8 @@ python ccdl-win.py -u 6 -l en_US -p win64 -s phsp,idsn,ilst -x
 ```
 python ccdl-win.py -u 6 -l en_US,fr_FR -p win64 -s phsp,idsn,ilst -x
 ```
-5. Working on filtering Speech to Text Language Pack modules for AME (v26x). (Current script will download all available modules!!)
+5. Some installer version may not have a compressed version. Use build_installer_lg.py (v 1.1.0) instead.
+6. Setup version 6x can use with latest ACC version.
+```
+python build_installer.py -v 6.11.0.478.6
+```
